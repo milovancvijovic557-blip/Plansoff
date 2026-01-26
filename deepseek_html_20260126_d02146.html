@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Минималистичный планировщик задач</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Минималистичный планировщик</h1>
+            <p class="subtitle">Добавляйте и управляйте задачами в стильном черно-желтом интерфейсе</p>
+        </header>
+        
+        <div class="input-section">
+            <input type="text" class="input-field" id="taskInput" placeholder="Новая задача..." autofocus>
+            <button class="add-btn" id="addBtn">
+                <i class="fas fa-plus"></i> Добавить
+            </button>
+        </div>
+        
+        <div class="filters-section">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="active">Активные</button>
+                <button class="filter-btn" data-filter="completed">Выполненные</button>
+            </div>
+            
+            <div class="remaining-tasks">
+                Осталось <span id="remainingCount">0</span>
+            </div>
+        </div>
+        
+        <div class="tasks-section">
+            <h2 class="section-title">
+                <i class="fas fa-tasks"></i> Задачи
+            </h2>
+            
+            <ul class="tasks-list" id="tasksList">
+                <!-- Задачи будут добавляться здесь -->
+            </ul>
+            
+            <div id="emptyState" class="empty-state">
+                <i class="fas fa-clipboard-list"></i>
+                <p>Пока нет задач. Добавьте первую задачу выше.</p>
+            </div>
+        </div>
+        
+        <div class="stats">
+            <div>Всего задач: <span id="totalTasks">0</span></div>
+            <div>Выполнено: <span id="completedTasks">0</span></div>
+            <div>Активных: <span id="activeTasks">0</span></div>
+        </div>
+        
+        <footer>
+            <p>Задачи сохраняются автоматически в вашем браузере</p>
+            <p>Минималистичный планировщик &copy; 2023</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
